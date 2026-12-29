@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0477-total-hamming-distance) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0198-house-robber) |
 | [0233-number-of-digit-one](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0233-number-of-digit-one) |
 | [0300-longest-increasing-subsequence](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0486-predict-the-winner) |
 | [0518-coin-change-ii](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0518-coin-change-ii) |
@@ -623,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0199-binary-tree-right-side-view](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0199-binary-tree-right-side-view) |
+| [0322-coin-change](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0404-sum-of-left-leaves) |
 ## Merge Sort
 |  |
@@ -725,9 +728,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/saurabhchaudhary-18/LeetCodeCpp/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
